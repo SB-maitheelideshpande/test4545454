@@ -1,0 +1,717 @@
+{
+  "collapseTableOfContents": true,
+  "items": [
+    {
+      "type": "divider",
+      "title": "XM Extension SDK"
+    },
+    {
+      "type": "item",
+      "title": "Overview",
+      "uri": "docs/ove-extension-sdk.md",
+      "slug": "extension-sdk-overview"
+    },
+    {
+      "type": "item",
+      "title": "Get Started",
+      "uri": "docs/qui-extension-sdk.md",
+      "slug": "extension-sdk-quickstart"
+    },
+    {
+      "type": "item",
+      "title": "Deep Dive",
+      "uri": "docs/fou-extension-sdk.md",
+      "slug": "extension-sdk-deep-dive"
+    },
+    {
+      "type": "group",
+      "title": "XM Extensions",
+      "uri": "docs/extensions/ove-extensions.md",
+      "items": [
+        {
+          "type": "item",
+          "title": "Overview",
+          "uri": "docs/extensions/ove-extensions.md",
+          "slug": "extension-overview"
+        },
+        {
+          "type": "item",
+          "title": "Get Started",
+          "uri": "docs/extensions/qui-extensions.md",
+          "slug": "extension-quickstart"
+        },
+        {
+          "type": "item",
+          "title": "Deep Dive",
+          "uri": "docs/extensions/fou-extensions.md",
+          "slug": "extension-deep-dive"
+        },
+        {
+          "type": "item",
+          "title": "Glossary",
+          "uri": "docs/extensions/glo-extensions.md",
+          "slug": "extension-glossary"
+        },
+        {
+          "type": "group",
+          "title": "XM Extension Features",
+          "items": [
+            {
+              "type": "item",
+              "title": "Manifest",
+              "uri": "docs/extensions/features/fou-manifest.md",
+              "slug": "extension-manifest"
+            },
+            {
+              "type": "item",
+              "title": "Authentication",
+              "uri": "docs/extensions/features/fou-authentication.md",
+              "slug": "extension-authentication-overview"
+            },
+            {
+              "type": "item",
+              "title": "Translations",
+              "uri": "docs/extensions/features/fou-translations.md",
+              "slug": "extension-translations"
+            },
+            {
+              "type": "item",
+              "title": "UX Content",
+              "uri": "docs/extensions/features/fou-ux-content.md",
+              "slug": "extension-ux-content"
+            },
+            {
+              "type": "item",
+              "title": "Collaboration",
+              "uri": "docs/extensions/features/fou-collaboration.md",
+              "slug": "extension-collaboration"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "XM Extension Publishing",
+          "visibility": "thirdParty",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/extensions/publishing/ove-publishing.md",
+              "slug": "extension-publishing-overview"
+            },
+            {
+              "type": "item",
+              "title": "Licensing",
+              "uri": "docs/extensions/publishing/fou-licensing.md",
+              "slug": "extension-licensing"
+            },
+            {
+              "type": "item",
+              "title": "Certification",
+              "uri": "docs/extensions/publishing/fou-certification.md",
+              "slug": "extension-certification"
+            },
+            {
+              "type": "item",
+              "title": "Publishing",
+              "uri": "docs/extensions/publishing/fou-publishing.md",
+              "slug": "extension-publishing"
+            },
+            {
+              "type": "item",
+              "title": "Listing",
+              "uri": "docs/extensions/publishing/fou-listing.md",
+              "slug": "extension-listing"
+            },
+            {
+              "type": "item",
+              "title": "Enablement",
+              "uri": "docs/extensions/publishing/fou-enablement.md",
+              "slug": "extension-enablement"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "XM Extension Tooling",
+          "items": [
+            {
+              "type": "item",
+              "title": "XMT CLI Commands",
+              "uri": "docs/extensions/tooling/com-xmt-cli-extensions.md",
+              "slug": "extension-tooling-cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "XM Plugins",
+      "items": [
+        {
+          "type": "item",
+          "title": "Overview",
+          "uri": "docs/plugins/ove-plugins.md",
+          "slug": "plugin-overview"
+        },
+        {
+          "type": "item",
+          "title": "Get Started",
+          "uri": "docs/plugins/qui-plugins.md",
+          "slug": "plugin-quickstart"
+        },
+        {
+          "type": "item",
+          "title": "Deep Dive",
+          "uri": "docs/plugins/fou-plugins.md",
+          "slug": "plugin-deep-dive"
+        },
+        {
+          "type": "group",
+          "title": "Features",
+          "items": [
+            {
+              "type": "item",
+              "title": "XM Functions",
+              "uri": "docs/plugins/features/fou-xm-function.md",
+              "slug": "plugin-feature-xm-function"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Tooling",
+          "items": [
+            {
+              "type": "item",
+              "title": "Plugin Client Guide",
+              "uri": "docs/plugins/tooling/fou-plugin-client.md",
+              "slug": "plugin-tooling-client"
+            },
+            {
+              "type": "item",
+              "title": "Plugin Client Commands",
+              "uri": "docs/plugins/tooling/com-plugin-client.md",
+              "slug": "plugin-tooling-client-reference"
+            },
+            {
+              "type": "item",
+              "title": "Plugin XMT Commands",
+              "uri": "docs/plugins/tooling/com-xmt-cli-plugins.md",
+              "slug": "plugin-tooling-xmt"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Custom Block",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/custom-block/ove-custom-block.md",
+              "slug": "custom-block-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/custom-block/qui-custom-block.md",
+              "slug": "custom-block-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/custom-block/fou-custom-block.md",
+              "slug": "custom-block-deep-dive"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Embed Insight",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/embed-insight/ove-embed-insight.md",
+              "slug": "embed-insight-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/embed-insight/qui-embed-insight.md",
+              "slug": "embed-insight-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/embed-insight/fou-embed-insight.md",
+              "slug": "embed-insight-deep-dive"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Purpose-built App",
+          "visibility": "earlyAccess",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/purpose-built-app/ove-purpose-built-app.md",
+              "slug": "purpose-built-app-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/purpose-built-app/qui-purpose-built-app.md",
+              "slug": "purpose-built-app-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/purpose-built-app/fou-purpose-built-app.md",
+              "slug": "purpose-built-app-deep-dive"
+            },
+            {
+              "type": "item",
+              "title": "API Reference",
+              "uri": "docs/plugins/purpose-built-app/api-purpose-built-app.md",
+              "slug": "purpose-built-app-api-reference"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Reporting Widget",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/reporting-widget/ove-reporting-widget.md",
+              "slug": "reporting-widget-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/reporting-widget/qui-reporting-widget.md",
+              "slug": "reporting-widget-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/reporting-widget/fou-reporting-widget.md",
+              "slug": "reporting-widget-deep-dive"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Survey Question",
+          "visibility": "earlyAccess",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/survey-question/ove-survey-question.md",
+              "slug": "survey-question-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/survey-question/qui-survey-question.md",
+              "slug": "survey-question-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/survey-question/fou-survey-question.md",
+              "slug": "survey-question-deep-dive"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Workflow Event",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/workflow-event/ove-workflow-event.md",
+              "slug": "workflow-event-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/workflow-event/qui-workflow-event.md",
+              "slug": "workflow-event-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/workflow-event/fou-workflow-event.md",
+              "slug": "workflow-event-deep-dive"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "Workflow Task",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/workflow-task/ove-workflow-task.md",
+              "slug": "workflow-task-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/workflow-task/qui-workflow-task.md",
+              "slug": "workflow-task-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/workflow-task/fou-workflow-task.md",
+              "slug": "workflow-task-deep-dive"
+            },
+            {
+              "type": "group",
+              "title": "Tutorials",
+              "items": [
+                {
+                  "type": "item",
+                  "title": "Workflows Task",
+                  "uri": "docs/plugins/workflow-task/tutorials/tut-workflow-task-overview.md",
+                  "slug": "workflow-task-tutorial-overview"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "title": "XM Solution",
+          "visibility": "earlyAccess",
+          "items": [
+            {
+              "type": "item",
+              "title": "Overview",
+              "uri": "docs/plugins/xm-solution/ove-xm-solution.md",
+              "slug": "xm-solution-overview"
+            },
+            {
+              "type": "item",
+              "title": "Quickstart",
+              "uri": "docs/plugins/xm-solution/qui-xm-solution.md",
+              "slug": "xm-solution-quickstart"
+            },
+            {
+              "type": "item",
+              "title": "Deep Dive",
+              "uri": "docs/plugins/xm-solution/fou-xm-solution.md",
+              "slug": "xm-solution-deep-dive"
+            },
+            {
+              "type": "group",
+              "title": "Features",
+              "items": [
+                {
+                  "type": "item",
+                  "title": "Catalog Configuration",
+                  "uri": "docs/plugins/xm-solution/features/fou-catalog-configuration.md",
+                  "slug": "xm-solution-feature-catalog"
+                },
+                {
+                  "type": "item",
+                  "title": "Context",
+                  "uri": "docs/plugins/xm-solution/features/fou-context.md",
+                  "slug": "xm-solution-feature-context"
+                },
+                {
+                  "type": "item",
+                  "title": "Execution",
+                  "uri": "docs/plugins/xm-solution/features/fou-execution.md",
+                  "slug": "xm-solution-feature-execution"
+                },
+                {
+                  "type": "item",
+                  "title": "Navigation",
+                  "uri": "docs/plugins/xm-solution/features/fou-navigation.md",
+                  "slug": "xm-solution-feature-navigation"
+                },
+                {
+                  "type": "item",
+                  "title": "Plugin Configuration",
+                  "uri": "docs/plugins/xm-solution/features/fou-plugin-configuration.md",
+                  "slug": "xm-solution-feature-configuration"
+                },
+                {
+                  "type": "item",
+                  "title": "Setup Assistant",
+                  "uri": "docs/plugins/xm-solution/features/fou-setup-assistant.md",
+                  "slug": "xm-solution-feature-setup-assistant"
+                },
+                {
+                  "type": "item",
+                  "title": "Translations",
+                  "uri": "docs/plugins/xm-solution/features/fou-solution-translations.md",
+                  "slug": "xm-solution-feature-translations"
+                },
+                {
+                  "type": "item",
+                  "title": "Test and Validate",
+                  "uri": "docs/plugins/xm-solution/features/fou-test-validate.md",
+                  "slug": "xm-solution-feature-test"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "title": "Resources",
+              "items": [
+                {
+                  "type": "item",
+                  "title": "List of Resources",
+                  "uri": "docs/plugins/xm-solution/resources/ove-resources.md",
+                  "slug": "xm-solution-resource-directory"
+                },
+                {
+                  "type": "item",
+                  "title": "Action Planning",
+                  "uri": "docs/plugins/xm-solution/resources/ove-action-planning.md",
+                  "slug": "xm-solution-resource-action-planning"
+                },
+                {
+                  "type": "item",
+                  "title": "Dashboard",
+                  "uri": "docs/plugins/xm-solution/resources/ove-dashboard.md",
+                  "slug": "xm-solution-resource-dashboard"
+                },
+                {
+                  "type": "item",
+                  "title": "Dashboard Static Benchmark",
+                  "uri": "docs/plugins/xm-solution/resources/ove-dashboard-static-benchmark.md",
+                  "slug": "xm-solution-resource-static-benchmark"
+                },
+                {
+                  "type": "item",
+                  "title": "EX Project",
+                  "uri": "docs/plugins/xm-solution/resources/ove-ex-project.md",
+                  "slug": "xm-solution-resource-ex-project"
+                },
+                {
+                  "type": "item",
+                  "title": "Message Template",
+                  "uri": "docs/plugins/xm-solution/resources/ove-message-template.md",
+                  "slug": "xm-solution-resource-message"
+                },
+                {
+                  "type": "item",
+                  "title": "Bain Outer Loop",
+                  "uri": "docs/plugins/xm-solution/resources/ove-outer-loop.md",
+                  "slug": "xm-solution-resource-outer-loop"
+                },
+                {
+                  "type": "item",
+                  "title": "Printed Report",
+                  "uri": "docs/plugins/xm-solution/resources/ove-printed-report.md",
+                  "slug": "xm-solution-resource-printed-report"
+                },
+                {
+                  "type": "item",
+                  "title": "Project",
+                  "uri": "docs/plugins/xm-solution/resources/ove-project.md",
+                  "slug": "xm-solution-resource-project"
+                },
+                {
+                  "type": "item",
+                  "title": "Site Intercept",
+                  "uri": "docs/plugins/xm-solution/resources/ove-site-intercept.md",
+                  "slug": "xm-solution-resource-site-intercept"
+                },
+                {
+                  "type": "item",
+                  "title": "Survey",
+                  "uri": "docs/plugins/xm-solution/resources/ove-survey.md",
+                  "slug": "xm-solution-resource-survey"
+                },
+                {
+                  "type": "item",
+                  "title": "Workflow",
+                  "uri": "docs/plugins/xm-solution/resources/ove-workflow.md",
+                  "slug": "xm-solution-resource-workflow"
+                },
+                {
+                  "type": "item",
+                  "title": "Workflow Task",
+                  "uri": "docs/plugins/xm-solution/resources/ove-task.md",
+                  "slug": "xm-solution-resource-workflow-task"
+                },
+                {
+                  "type": "item",
+                  "title": "Text IQ",
+                  "uri": "docs/plugins/xm-solution/resources/ove-text-iq.md",
+                  "slug": "xm-solution-resource-text-iq"
+                },
+                {
+                  "type": "item",
+                  "title": "360 Dashboard",
+                  "uri": "docs/plugins/xm-solution/resources/ove-three-sixty-dashboard.md",
+                  "slug": "xm-solution-resource-360-dashboard"
+                },
+                {
+                  "type": "item",
+                  "title": "Workflow Event",
+                  "uri": "docs/plugins/xm-solution/resources/ove-trigger.md",
+                  "slug": "xm-solution-resource-workflow-event"
+                },
+                {
+                  "type": "group",
+                  "title": "CX Project",
+                  "items": [
+                    {
+                      "type": "item",
+                      "title": "CX Project",
+                      "uri": "docs/plugins/xm-solution/resources/ove-voc-project.md",
+                      "slug": "xm-solution-resource-cx-project"
+                    },
+                    {
+                      "type": "item",
+                      "title": "Dashboards and data",
+                      "uri": "docs/plugins/xm-solution/resources/ove-voc-data-project.md",
+                      "slug": "xm-solution-resource-dashboard-data"
+                    }
+                  ]
+                },
+                {
+                  "type": "item",
+                  "title": "XM Directory Contact List",
+                  "uri": "docs/plugins/xm-solution/resources/ove-xmd-contact-list.md",
+                  "slug": "xm-solution-resource-xmd-contact-list"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "title": "Tooling",
+              "items": [
+                {
+                  "type": "item",
+                  "title": "Javascript Library",
+                  "uri": "docs/plugins/xm-solution/tooling/com-javascript-library.md",
+                  "slug": "xm-solution-tooling-library"
+                },
+                {
+                  "type": "item",
+                  "title": "Solution CLI",
+                  "uri": "docs/plugins/xm-solution/tooling/com-solution-cli.md",
+                  "slug": "xm-solution-tooling-cli"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "title": "Tutorials",
+              "items": [
+                {
+                  "type": "item",
+                  "title": "Solution Overview",
+                  "uri": "docs/plugins/xm-solution/tutorials/tut-xm-solution-overview.md",
+                  "slug": "xm-solution-tutorial-overview"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "Resources",
+      "items": [
+        {
+          "type": "item",
+          "title": "What's New",
+          "uri": "docs/resources/ove-updates.md",
+          "slug": "xm-developer-updates"
+        },
+        {
+          "type": "item",
+          "title": "Newsletter",
+          "uri": "docs/resources/ove-newsletters.md",
+          "slug": "xm-developer-newsletter"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "Features",
+      "items": [
+        {
+          "type": "item",
+          "title": "Security Deep Dive",
+          "uri": "docs/features/security/fou-extension-sdk-security.md",
+          "slug": "extension-sdk-security-deep-dive"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "title": "Tooling",
+      "items": [
+        {
+          "type": "item",
+          "title": "Tooling Overview",
+          "uri": "docs/tooling/ove-extension-sdk-tools.md",
+          "slug": "extension-sdk-tooling-overview"
+        },
+        {
+          "type": "item",
+          "title": "Tooling Get Started",
+          "uri": "docs/tooling/qui-extension-sdk-tools.md",
+          "slug": "extension-sdk-tooling-quickstart"
+        },
+        {
+          "type": "item",
+          "title": "XMT CLI Command Reference",
+          "uri": "docs/tooling/com-xmt-cli.md",
+          "slug": "extension-sdk-tooling-cli"
+        },
+        {
+          "type": "item",
+          "title": "Developer Accounts",
+          "uri": "docs/tooling/fou-developer-accounts.md",
+          "slug": "extension-sdk-tooling-developer-accounts"
+        },
+        {
+          "type": "item",
+          "title": "Developer Sandbox (Brand)",
+          "uri": "docs/tooling/fou-developer-brand.md",
+          "slug": "extension-sdk-tooling-developer-brand"
+        },
+        {
+          "type": "item",
+          "title": "Developer Portal",
+          "uri": "docs/tooling/fou-developer-portal.md",
+          "slug": "extension-sdk-tooling-developer-portal"
+        },
+        {
+          "type": "item",
+          "title": "XM Developer Assistant",
+          "uri": "docs/tooling/fou-xm-developer-assistant.md",
+          "slug": "extension-sdk-tooling-developer-assistant"
+        },
+        {
+          "type": "item",
+          "title": "Qualtrics Design System Overview",
+          "uri": "docs/tooling/ove-design-system.md",
+          "slug": "extension-sdk-tooling-design-system"
+        }
+      ]
+    }
+  ],
+  "version": 2
+}
