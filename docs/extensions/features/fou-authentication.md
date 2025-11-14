@@ -7,7 +7,7 @@ stoplight-id: t4bou3kk3tw5r
 ## Objectives
 
 In this guide you will:
-
+dfsfs
 1. **Learn** about the authentication schemes supported by Qualtrics XM Extensions
 2. **Review** the steps to enable each authentication scheme in your XM Extension and Plugins:
 3. **Review** the steps for users to connect their 3rd-party accounts in each scheme
